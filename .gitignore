@@ -1,0 +1,30 @@
+Environment & Secrets.env
+.env.*
+*.envOutput PDF Reports*.pdf
+*.PDF
+
+PyInstaller & PyArmor Build Artifactsbuild/
+dist/
+dist_obf/
+.spec
+.pyarmor/
+pyarmor_runtime_/
+pytransform/
+
+Python Bytecode & Virtual Environmentspycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+Excel Temporary Lock Files~$*.xlsx
+~$*.xlsIDE & OS Files.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
