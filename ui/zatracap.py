@@ -33,9 +33,9 @@ class ZabbixAutomationApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Zatton App")
-        self.root.geometry("380x640")
-        self.root.minsize(380, 640)
-        self.root.maxsize(380, 640)
+        self.root.geometry("380x680")
+        self.root.minsize(380, 680)
+        self.root.maxsize(380, 680)
 
         self._apply_window_icon()
 
@@ -77,7 +77,7 @@ class ZabbixAutomationApp:
         title_label = ctk.CTkLabel(
             title_frame, text="•   Zatton App   •", font=("Inter", 14, "bold")
         )
-        title_label.pack(pady=0)
+        title_label.pack(pady=2)
 
         subtitle_label = ctk.CTkLabel(
             title_frame,
@@ -85,17 +85,6 @@ class ZabbixAutomationApp:
             font=("Inter", 12),
         )
         subtitle_label.pack(pady=0)
-        
-        # Watermark
-        watermark_frame = ctk.CTkFrame(self.root, fg_color="transparent")
-        watermark_frame.pack(pady=0, padx=10, fill="x")
-        watermark_label = ctk.CTkLabel(
-            watermark_frame,
-            text="©2026 ratipray",
-            font=("Inter", 10, "bold"),
-            text_color="#505050",
-        )
-        watermark_label.pack(pady=0)
 
         # Excel File Selection
         excel_frame = ctk.CTkFrame(self.root, fg_color="transparent")
@@ -221,7 +210,18 @@ class ZabbixAutomationApp:
             font=("Inter", 12),
             height=34,
         )
-        self.start_button.pack(pady=(8, 12))
+        self.start_button.pack(pady=(8, 2))
+
+        # Watermark
+        watermark_frame = ctk.CTkFrame(self.root, fg_color="transparent")
+        watermark_frame.pack(pady=0, padx=10, fill="x")
+        watermark_label = ctk.CTkLabel(
+            watermark_frame,
+            text="©2026 ratipray",
+            font=("Inter", 10, "bold"),
+            text_color="#505050",
+        )
+        watermark_label.pack(pady=(0, 10))
 
     def browse_excel(self):
         file_path = filedialog.askopenfilename(
