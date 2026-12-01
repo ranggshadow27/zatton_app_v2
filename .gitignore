@@ -1,6 +1,9 @@
 Environment & Secrets.env
 .env.*
-*.envOutput PDF Reports*.pdf
+*.env
+
+Output PDF Reports
+*.pdf
 *.PDF
 
 PyInstaller & PyArmor Build Artifactsbuild/
